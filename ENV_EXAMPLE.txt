@@ -1,0 +1,7 @@
+
+# דוגמה לקובץ .env / משתני סביבה
+# בפועל המפתח ישתמש בזה לפי השירות (Docker / Render / Railway וכו').
+
+GOOGLE_APPLICATION_CREDENTIALS=/app/service-account.json
+GOOGLE_CLOUD_PROJECT=verifyai-fraud
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
