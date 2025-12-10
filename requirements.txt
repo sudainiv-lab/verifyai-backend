@@ -1,7 +1,5 @@
-
-fastapi
-uvicorn[standard]
-python-multipart
-pydantic
-google-cloud-vision
-google-generativeai
+fastapi==0.124.0
+uvicorn[standard]==0.38.0
+python-multipart==0.0.20
+pydantic==2.12.5
+google-cloud-vision==3.11.0
